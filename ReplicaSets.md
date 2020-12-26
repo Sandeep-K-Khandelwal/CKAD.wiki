@@ -32,9 +32,9 @@ spec:
 
 **ReplicaSet** - We need to specify `selector` for ReplicaSet. The `selector` is optional for the ReplicationController
 * `kubectl create -f rs-definition.yml` - Create ReplicaSet based on the definition file
-* `kubectl get replicasets` - Get the list of Replication controllers
+* `kubectl get replicasets` - Get the list of ReplicaSets
 * `kubectl delete replicaset <replication_controller_name>` - Delete the specified ReplicaSet. It also deletes the underlying Pods
-* `kubectl describe replicaset <replication_controller_name>` - Get details about the specified Replication controller
+* `kubectl describe replicaset <replication_controller_name>` - Get details about the specified ReplicaSet
 
 ```
 apiVersion: apps/v1
