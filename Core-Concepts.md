@@ -6,3 +6,4 @@
 * **Master node** - The master is another node with Kubernetes installed in it, and is configured as a Master. The master watches over the nodes in the cluster and is responsible for the actual orchestration of containers on the worker nodes.
 
 # [POD](https://github.com/Sandeep-K-Khandelwal/CKAD/wiki/POD)
+# [ReplicaSets](https://github.com/Sandeep-K-Khandelwal/CKAD/wiki/ReplicaSets)
