@@ -9,3 +9,4 @@
 # [ReplicaSets](https://github.com/Sandeep-K-Khandelwal/CKAD/wiki/ReplicaSets)
 # [Deployment](https://github.com/Sandeep-K-Khandelwal/CKAD/wiki/Deployment)
 # [Namespace](https://github.com/Sandeep-K-Khandelwal/CKAD/wiki/Namespace)
+# [Imperative-commands](https://github.com/Sandeep-K-Khandelwal/CKAD/wiki/Imperative-commands)
