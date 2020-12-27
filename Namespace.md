@@ -11,3 +11,5 @@ metadata:
   name: dev
 ```
 * We can switch the namespace using the following command - `kubectl config set-context $(kubectl config current-context) --namespace=<namespace_name>`
+* Use `--all-namespaces` to get the information from all namespaces
+* The DNS to access the service from another namespace - `db-service.marketing.svc.cluster.local`. Here `db-service` is the service name, `marketing` is the namespace name, `svc` is the subdomain for the services and `cluster.local` is the default cluster 
