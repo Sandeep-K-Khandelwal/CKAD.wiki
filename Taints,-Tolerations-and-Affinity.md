@@ -1,3 +1,4 @@
+# Taints and Tolerations
 * Taints are applied on Node and Tolerations is applied on the PODs
 * Taints and tolerations work together to ensure that nodes accept only specific pods. However, this does not guarantee that PODs will always be placed on the tainted node
 * A toleration "matches" a taint if the keys are the same and the effects are the same.
@@ -19,3 +20,29 @@ spec:
   value: "value1"
   effect: "NoSchedule"
 ```
+# Node Selector and Affinity
+Node Selector and Affinity are used to make sure pods are places only on the desired nodes
+
+## Node Selector 
+* Node Selector works based on the labels assigned on the POD and Node. Nodes are placed on the nodes with matching labels only
+* Add label to a node - `kubectl label node <node_name> key=value`
+* Example : `kubectl label node node01 size=large`
+* Add the node selector in the POD definition file 
+```
+apiVersion: v1
+kind: Pod
+metadata:
+  name: myapp-pod
+  labels:
+    app: myapp
+    type: front-end
+spec:
+  containers:
+    - name: nginx-container
+      image: nginx
+  nodeSelector:
+    size: large
+```
+* Node Selector doesn't work well with complex logic
+
+## Affinity
