@@ -76,4 +76,6 @@ spec:
         configMapKeyRef:
           name: app-config
           key: APP_COLOR
+
+# Secrets
        
