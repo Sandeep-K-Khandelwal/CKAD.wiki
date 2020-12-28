@@ -85,7 +85,7 @@ spec:
 ### Create Secret using imperative way by specifying key-value pair in the command line
 * `kubectl create secret generic <secret-name> --from-literal=key=value`
 * `kubectl create secret generic app-secret --from-literal=DB_host=local`
-* `kubectl create secret generic app-secret --from-literal=DB_host=local --from-literal=DB_root_user=root`
+* `kubectl create secret generic app-secret --from-literal=DB_host=local --from-literal=DB_root_user=root --from-literal=DB_root_pwd=password`
 
 ### Create Secret using imperative way by specifying the file name
 * `kubectl create secret generic <secret-name> --from-file=path-to-file`
@@ -98,9 +98,9 @@ kind: Secret
 metadata:
   name: app-secret
 data:
-  DB_host: local
-  DB_root_user: root
-  DB_root_pwd: password
+  DB_host: bG9jYWwK
+  DB_root_user: cm9vdAo=
+  DB_root_pwd: cGFzc3dvcmQK
 ```
 In the above case, we need to specify the encoded values for the secret values like `echo -n 'local' | base64`
 ## Inject Secret
@@ -139,4 +139,5 @@ spec:
           name: app-secret
           key: DB_host
 ```
-      
+* `kubectl describe secret <secret-name` will display only the number of bytes as the value of the secret 
+* `kubectl get secret <secret-name -o yaml` will display the hased values of the secret. Use `echo -n <hash value> | base64 --decode` to get the actual value
