@@ -4,3 +4,4 @@ Run command in a POD congtaginer - `kubectl exec ubuntu-sleeper -- <command>`
 # [Environment-Variables](https://github.com/Sandeep-K-Khandelwal/CKAD/wiki/Environment-Variables-(ConfigMaps-and-Secrets))
 # [Security-Context](https://github.com/Sandeep-K-Khandelwal/CKAD/wiki/Security-Context)
 # [Service Accounts](https://github.com/Sandeep-K-Khandelwal/CKAD/wiki/Service-Accounts)
+# [Resource Requirements](https://github.com/Sandeep-K-Khandelwal/CKAD/wiki/Resource-Requirements)
