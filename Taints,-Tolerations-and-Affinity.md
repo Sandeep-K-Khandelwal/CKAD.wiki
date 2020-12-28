@@ -46,3 +46,28 @@ spec:
 * Node Selector doesn't work well with complex logic
 
 ## Affinity
+```
+apiVersion: v1
+kind: Pod
+metadata:
+  name: myapp-pod
+spec:
+  containers:
+    - name: nginx-container
+      image: nginx
+  affinity:
+    nodeAffinity:
+      requiredDuringSchedulingIgnoredDuringExecution:
+        nodeSelectorTerms:
+        - matchExpressions:
+          - key: Size
+            operator: In
+            values:
+            - Large
+```
+Valid values as of now are -
+1. requiredDuringSchedulingIgnoredDuringExecution
+1. preferredDuringSchedulingIgnoredDuringExecution
+
+Future values are - 
+requiredDuringSchedulingRequiredDuringExecution
