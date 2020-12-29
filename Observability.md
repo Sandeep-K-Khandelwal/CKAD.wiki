@@ -1,0 +1,1 @@
+# [Readiness and Liveness Probe](https://github.com/Sandeep-K-Khandelwal/CKAD/wiki/Readiness-and-Liveness-Probe)
