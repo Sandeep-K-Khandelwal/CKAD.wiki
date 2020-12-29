@@ -4,7 +4,7 @@
    * `kubectl apply -f deployment-definition.yml`
    * `kubectl set image <deployment_name> <older_image_name>=<newer_image_name>`
 * Status of the deployment
-   * `kubectl rollout status <deployment_name>`
-   * `kubectl rollout history <deployment_name>`
+   * `kubectl rollout status deployment <deployment_name>`
+   * `kubectl rollout history deployment<deployment_name>`
 * Rollback of the deployment
-   * `kubectl rollout undo <deployment_name>`
+   * `kubectl rollout undo deployment <deployment_name>`
