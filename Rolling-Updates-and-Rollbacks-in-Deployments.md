@@ -6,7 +6,7 @@
    * `kubectl edit deployment <deployment_name>`
    * Use the `--record` field to record the command in the revision history used to update the deployment 
 * Status of the deployment
-   * `kubectl rollout status <deployment_name>`
-   * `kubectl rollout history <deployment_name>`
+   * `kubectl rollout status deployment <deployment_name>`
+   * `kubectl rollout history deployment <deployment_name>`
 * Rollback of the deployment
-   * `kubectl rollout undo <deployment_name>`
+   * `kubectl rollout undo deployment <deployment_name>`
