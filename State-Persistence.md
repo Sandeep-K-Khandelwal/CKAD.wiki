@@ -37,10 +37,11 @@ A Persistent Volume is a Cluster-wide pool of storage volumes configured by an a
 ```
 apiVersion: v1
 kind: PersistentVolume
-metatadata: 
+metadata: 
   name: pv-vol1
 spec:
-  accessModes: ReadWriteOnce
+  accessModes: 
+  - ReadWriteOnce
   capacity:
     storage: 1Gi
   hostPath:
