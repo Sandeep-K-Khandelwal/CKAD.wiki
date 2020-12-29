@@ -16,6 +16,10 @@ spec:
       # By default and for convenience, the Kubernetes control plane will allocate a port from a range (default: 30000-32767)
       nodePort: 30007
 ```
+```
+kubectl create service nodeport my-service --tcp=80:80 --dry-run=client -o=yaml
+Add nodePort later on
+```
 
 # Cluster IP
 ```
@@ -31,4 +35,7 @@ spec:
     - port: 80
       targetPort: 80
 
+```
+```
+kubectl create service clusterip my-servicse --tcp=80:80 --dry-run=client -o=yaml 
 ```
