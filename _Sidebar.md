@@ -1,0 +1,1 @@
+# [Core Concepts](https://github.com/Sandeep-K-Khandelwal/CKAD/wiki/Core-Concepts)
