@@ -31,5 +31,20 @@ spec:
       volumeID: "<volume id>"
       fsType: ext4
 ```
- 
+# Persistent Volumes
+A Persistent Volume is a Cluster-wide pool of storage volumes configured by an administrator, to be used by users deploying applications on the cluster. The users can now select storage from this pool using Persistent Volume Claims.
+
+```
+apiVersion: v1
+kind: PersistentVolume
+metatadata: 
+  name: pv-vol1
+spec:
+  accessModes: ReadWriteOnce
+  capacity:
+    storage: 1Gi
+  hostPath:
+    path: /data
+```
+
 
