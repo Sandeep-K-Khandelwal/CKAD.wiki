@@ -1,1 +1,2 @@
 # [Readiness and Liveness Probe](https://github.com/Sandeep-K-Khandelwal/CKAD/wiki/Readiness-and-Liveness-Probe)
+# [Logging, Monitor and Debugging in Kubernetes](https://github.com/Sandeep-K-Khandelwal/CKAD/wiki/https://github.com/Sandeep-K-Khandelwal/CKAD/wiki/Logging,-Monitor-and-Debugging-in-Kubernetes)
