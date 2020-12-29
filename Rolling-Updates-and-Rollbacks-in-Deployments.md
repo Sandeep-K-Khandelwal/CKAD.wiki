@@ -1,0 +1,10 @@
+* Create a deployment - `kubectl create -f deployment-definition.yml`
+* List the deployments -`kubectl get deployments`
+* Update the deployment - 
+   * `kubectl apply -f deployment-definition.yml`
+   * `kubectl set image <deployment_name> <older_image_name>=<newer_image_name>`
+* Status of the deployment
+   * `kubectl rollout status <deployment_name>`
+   * `kubectl rollout history <deployment_name>`
+* Rollback of the deployment
+   * `kubectl rollout undo <deployment_name>`
