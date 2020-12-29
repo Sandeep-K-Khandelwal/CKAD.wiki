@@ -2,7 +2,7 @@
 * List the deployments -`kubectl get deployments`
 * Update the deployment - 
    * `kubectl apply -f deployment-definition.yml`
-   * `kubectl set image <deployment_name> <older_image_name>=<newer_image_name>`
+   * `kubectl set image <deployment_name> <container_name>=<newer_image_name>`
    * `kubectl edit deployment <deployment_name>`
    * Use the `--record` field to record the command in the revision history used to update the deployment 
 * Status of the deployment
