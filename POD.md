@@ -7,6 +7,7 @@ Kubernetes does not deploy containers directly on the worker nodes. The containe
 * Delete a pod - `kubectl delete pod <pod_name>`
 * Edit an existing pod (you can edit only the image name with this option) - `kubectl edit pod <pod_name>`
 * Edit an existing pod other than image name - Edit the file using the above command and save the file. Once the file is saved, delete the POD and recreate the pod using `kubectl create -f <file_name>`
+* Another option to update the image name for the POD - `kubectl set image pod <pod_name> <container_name>=<new image name>`
 
 **YAML Definition YAML file**
 ```
