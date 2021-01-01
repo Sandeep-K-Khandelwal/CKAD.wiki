@@ -23,3 +23,6 @@
 # Expose
 * `kubectl expose po nginx --name=svc1 --port=80 --target-port=9376`
 * `kubectl expose deployment nginx --name=svc1 --type=LoadBalancer`
+
+# Set namespace
+* We can switch the namespace using the following command - `kubectl config set-context $(kubectl config current-context) --namespace=<namespace_name>`
