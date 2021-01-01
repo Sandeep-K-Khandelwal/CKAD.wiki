@@ -13,3 +13,13 @@
 * Get history of a specific version - `kubectl rollout history deploy webapp --revision=7`
 * Pause the rollout - `kubectl rollout pause deploy webapp`
 * Autoscale - `kubectl autoscale deployment webapp --min=2 --max=5 --cpu-percent=80`
+
+# Job
+* `kubectl create job hello-job --image=busybox --dry-run -o yaml -- echo "Hello I am from job"`
+
+# Events
+* `kubectl get events --sort-by=.metadata.creationTimestamp`
+
+# Expose
+* `kubectl expose po nginx --name=svc1 --port=80 --target-port=9376`
+* `kubectl expose deployment nginx --name=svc1 --type=LoadBalancer`
