@@ -2,7 +2,7 @@
 
 * Use the following command to get the live logs from a Pod - `kubectl logs -f <podname>`
 * The above command works only if the pod contains only one container
-* If the pod has more than one container then we must specify the container name while getting the like - `kubectl logs -f <pod_name> <container_name>`
+* If the pod has more than one container then we must specify the container name while getting the log - `kubectl logs -f <pod_name> <container_name>`
 
 # Monitor and Debugging
 *  I’d like to know Node level metrics such as the number of nodes in the cluster, how many of them are healthy as well as performance metrics such as CPU. Memory, network and disk utilization.
