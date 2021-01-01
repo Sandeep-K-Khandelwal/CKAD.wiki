@@ -1,1 +1,1 @@
-# [Labels, Selectors and Annotations](https://github.com/Sandeep-K-Khandelwal/CKAD/wiki/Labels-Selectors-and-Annotations)
+# [Labels, Selectors and Annotations](https://github.com/Sandeep-K-Khandelwal/CKAD/wiki/Labels,-Selectors-and-Annotations)
